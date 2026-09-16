@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.*
+
+# Runtime data (blobs, local DB volumes) — never commit user data
+data/
+Data/
+
+# Personal information — resumes, CVs, experience inventories, application
+# records, trackers. Documents are never source in this repo. If a fixture
+# ever genuinely must be tracked, add it with `git add -f` and say why in
+# the PR.
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.pptx
+*.ndjson
+*.bak
